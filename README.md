@@ -11,4 +11,7 @@ Building **100% Pure-Rust / C / TypeScript** AI systems on a bare-metal Proxmox 
 - **Upstream `#![no_std]` Rust Kernel Contributions ([`nvdriver/nvdriver`](https://github.com/nvdriver/nvdriver)):**
   - [`nvdriver/nvdriver#969`](https://github.com/nvdriver/nvdriver/pull/969) — **MERGED** (`rmapi: fix Tesla M60 short name and Tesla P40 PCIe CE caps parity`, verified on physical `Tesla P40` CUDA silicon)
   - [`nvdriver/nvdriver#970`](https://github.com/nvdriver/nvdriver/pull/970) — **MERGED** (`mmu/vram: never admit unprobed Tesla M60/P40 on 16 GiB fallback`)
-  - [`nvdriver/nvdriver#986`](https://github.com/nvdriver/nvdriver/pull/986) — **OPEN** (`mmu/vram: add observed 0x4000_0309 Tesla P40 0x100ce0 golden vector`)
+  - [`nvdriver/nvdriver#986`](https://github.com/nvdriver/nvdriver/pull/986) — **MERGED** (`mmu/vram: add observed 0x4000_0309 Tesla P40 0x100ce0 golden vector`)
+- **Upstream Rust agent / MCP fixes (in review):**
+  - [`modelcontextprotocol/rust-sdk#1608`](https://github.com/modelcontextprotocol/rust-sdk/pull/1608) — **OPEN** (`fix(transport): propagate sse_retry to LocalSessionManager`)
+  - [`aaif-goose/goose#14116`](https://github.com/aaif-goose/goose/pull/14116) — **OPEN** (`fix(providers): retry non-streaming HTTP errors in github_copilot`)
