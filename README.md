@@ -1,11 +1,12 @@
 # Marcin Szul — Founder @ AIONS
 
-**[Live Landing & Beta](https://aions.lore-arc.org)** · **[Interactive Cockpit Demo](https://aions.lore-arc.org/demo)** · **[Pure-Rust AI Office & Reliability Suite (`v0.3.0`)](https://github.com/Marcin-Szul/aions-terminator-office)**
+**[Live Landing & Beta](https://aions.lore-arc.org)** · **[3-Min Live Engineering Session (YouTube)](https://youtu.be/OVHGnFwuwBE)** · **[Interactive Cockpit Demo](https://aions.lore-arc.org/demo)** · **[Pure-Rust AI Office & Reliability Suite (`v0.5.0`)](https://github.com/Marcin-Szul/aions-terminator-office)**
 
 ![AIONS Cockpit Showcase](assets/aions-showcase.png)
 
 Building **100% Pure-Rust / C / TypeScript** AI systems on a bare-metal Proxmox GPU lab (`Dual-Xeon + Tesla P40 24 GiB + 2x Tesla M60 8 GiB`):
 
+- **[Live Engineering Video — 25 HTTP Wiretap Replays & Multi-Vendor Resilience (YouTube 1080p)](https://youtu.be/OVHGnFwuwBE):** Unedited `AIONS WEB` session showing fleet continuity when one cloud provider hits quota while `Claude`, local `MiMi 35B` (`Tesla P40`), and `Bielik 11B v3.2` (`8 GB Tesla M60`) run 25 controlled `llama.cpp` replays (`0/5 -> 3/5`) that led to **`crates/aions-revolver`** ([GIF & code](https://github.com/Marcin-Szul/aions-terminator-office)).
 - **[`aions-terminator-office`](https://github.com/Marcin-Szul/aions-terminator-office) (`v0.3.0`, MIT / Apache-2.0):** Zero-Python deterministic tool & reliability suite — `typst` PDFs in ~50 ms, native `.xlsx` formulas, `i128` financial math, **`aions-engram`** (`19–52 µs` zero-VRAM DDR4 fact socket, `122` facts), **`oi-kit-embedded`** (`45/45` tests), **`agent-reliability-core`**, and **`Bielik-11B-v3.2` Neural Socket + `LFM3-Omni` Full-Duplex Voice**.
 - **[AIONS Web & Companion](https://aions.lore-arc.org) (`$0` Free):** Fixed-seat browser cockpit uniting `Claude Code`, `Codex`, `Antigravity`, local `llama.cpp` models, 2-way Telegram voice dispatch, and human teammates in one tab.
 - **Upstream `#![no_std]` Rust Kernel Contributions ([`nvdriver/nvdriver`](https://github.com/nvdriver/nvdriver)):**
