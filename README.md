@@ -16,3 +16,9 @@ Building **100% Pure-Rust / C / TypeScript** AI systems on a bare-metal Proxmox 
 - **Upstream Rust agent / MCP fixes (in review):**
   - [`modelcontextprotocol/rust-sdk#1608`](https://github.com/modelcontextprotocol/rust-sdk/pull/1608) — **OPEN** (`fix(transport): propagate sse_retry to LocalSessionManager`)
   - [`aaif-goose/goose#14116`](https://github.com/aaif-goose/goose/pull/14116) — **OPEN** (`fix(providers): retry non-streaming HTTP errors in github_copilot`)
+
+### Latest Milestone (2026-12-14)
+
+- **AIONS Four Engines** (`aions-revolver`, `aions-spitfire`, `aions-firestarter`, `aions-smack`) in pure Rust.
+- **90/90 (100%) Aider Polyglot Rust** (`pig_latin` 22/22, `bowling` 31/31, `poker` 37/37) on a single 24 GB Tesla P40 (`Qwen3.6-35B-A3B`, `enable_thinking: false`, MTP-2) via `aions-spitfire`.
+- **SMACKMY BITH UP (`aions-smack v0.1.0`)**: deterministic leak-gate, 6-channel campaign compiler, and video distillation planner.
