@@ -17,7 +17,24 @@ Building **100% Pure-Rust / C / TypeScript** AI systems on a bare-metal Proxmox 
   - [`modelcontextprotocol/rust-sdk#1608`](https://github.com/modelcontextprotocol/rust-sdk/pull/1608) — **OPEN** (`fix(transport): propagate sse_retry to LocalSessionManager`)
   - [`aaif-goose/goose#14116`](https://github.com/aaif-goose/goose/pull/14116) — **OPEN** (`fix(providers): retry non-streaming HTTP errors in github_copilot`)
 
-### Latest Milestone (2026-12-14)
+### Latest Milestone (2026-12-16) — Noworodek (NWRD v2): our own GPU inference engine, on par with or ahead of llama.cpp on a 2015 Tesla M60
+
+- **Noworodek (NWRD v2)** — LLM inference engine written from scratch in Rust + CUDA (runtime NVRTC), **zero external Rust crates** (`[dependencies]` is empty). White-box weights: every tensor lives outside the binary in our `.nwrd` format and can be inspected or edited.
+- Same model (`Qwen3-4B-Instruct-2507`, 4-bit K-quant), same single GM204 die of a **Tesla M60 (Maxwell, 2015, 8 GB)**, same `wikitext-2` text:
+
+| | Noworodek NWRD v2 | llama.cpp Q4_0 | llama.cpp Q4_K_M | F16 reference |
+|---|---|---|---|---|
+| Generation | **39.3 tok/s** | 38.2 tok/s | 30.9 tok/s | — |
+| Prompt reading (~512 tok) | 327 tok/s | 332 tok/s | 340 tok/s | — |
+| Perplexity (ctx 512, 10 chunks, lower = better) | **12.37** | 12.52 | 12.42 | 12.16 |
+| File size | 2.50 GB | 2.38 GB | 2.50 GB | 8.05 GB |
+
+<sub>llama.cpp: `llama-bench tg128 / pp512`, `llama-perplexity -c 512 --chunks 10`, all layers on GPU. Noworodek: live generation after a ~40-token prompt; prompt reading on a 507-token prompt; same perplexity setup (2,560 scored tokens).</sub>
+
+- **Hot-swappable skill cartridges** (LoRA + steering vectors + logit bias, built from scratch in the same engine): ~11 ms to mount, <1% speed cost, base weights never modified.
+- In production as the Polish full-duplex voice brain of the AIONS office. Engine source is not published.
+
+### Previous Milestone (2026-12-14)
 
 - **AIONS Four Engines** (`aions-revolver`, `aions-spitfire`, `aions-firestarter`, `aions-smack`) in pure Rust.
 - **90/90 (100%) Aider Polyglot Rust** (`pig_latin` 22/22, `bowling` 31/31, `poker` 37/37) on a single 24 GB Tesla P40 (`Qwen3.6-35B-A3B`, `enable_thinking: false`, MTP-2) via `aions-spitfire`.
