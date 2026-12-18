@@ -1,6 +1,6 @@
 # Marcin Szul — Founder @ AIONS
 
-**[Live Landing & Beta](https://aions.lore-arc.org)** · **[3-Min Live Engineering Session (YouTube)](https://youtu.be/OVHGnFwuwBE)** · **[Interactive Cockpit Demo](https://aions.lore-arc.org/demo)** · **[Pure-Rust AI Office & Reliability Suite (`v0.5.0`)](https://github.com/Marcin-Szul/aions-terminator-office)**
+**[Live Landing & Beta](https://aions.lore-arc.org)** · **[AIONS Film — Welcome to the Future (4.5 min, YouTube)](https://youtu.be/-Sn9ft-X64U)** · **[3-Min Live Engineering Session (YouTube)](https://youtu.be/OVHGnFwuwBE)** · **[Interactive Cockpit Demo](https://aions.lore-arc.org/demo)** · **[Pure-Rust AI Office & Reliability Suite (`v0.5.0`)](https://github.com/Marcin-Szul/aions-terminator-office)**
 
 ![AIONS Cockpit Showcase](assets/aions-showcase.png)
 
