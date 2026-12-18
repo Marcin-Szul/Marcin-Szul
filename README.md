@@ -17,7 +17,17 @@ Building **100% Pure-Rust / C / TypeScript** AI systems on a bare-metal Proxmox 
   - [`modelcontextprotocol/rust-sdk#1608`](https://github.com/modelcontextprotocol/rust-sdk/pull/1608) — **OPEN** (`fix(transport): propagate sse_retry to LocalSessionManager`)
   - [`aaif-goose/goose#14116`](https://github.com/aaif-goose/goose/pull/14116) — **OPEN** (`fix(providers): retry non-streaming HTTP errors in github_copilot`)
 
-### Latest Milestone (2026-12-16) — Noworodek (NWRD v2): our own GPU inference engine, on par with or ahead of llama.cpp on a 2015 Tesla M60
+### Latest Work (2026-12-17) — ACAE in Rust: deterministic code context for every agent in the office
+
+- **`acae`** — deterministic code/knowledge packer and retriever, rewritten in Rust from a measured earlier pipeline. One command packs a repository into a token-budgeted, secret-redacted context; another answers "where is X in the code?" with ranked symbols and the exact function bodies.
+- **Deterministic:** the same repository (334 files, ~109k tokens) packs to the byte-identical result twice, sealed with a BLAKE2b-256 pack hash.
+- **Fast enough to sit in front of every question:** `ask` answers in **31–310 ms** on single-project roots and ~4 s across the whole monorepo, on CPU only.
+- **Ranking:** BM25 over symbol names, signatures, paths, optional human descriptions, and (new today) string literals inside function bodies — so a search for a log message or an error string finds the function that emits it.
+- **Secrets never leave:** keys, tokens and passwords are redacted before anything is packed or returned. Independent review found three leak cases (typed constants, escaped quotes, over-redaction of a neighbouring field); all three are fixed and locked in by regression tests.
+- **42/42 tests**, `clippy -D warnings` clean, 7 dependencies. Built from one written spec, then passed through three rounds of independent code review before landing.
+- **Live in the office:** exposed as one extra tool on the shared memory bridge, so every agent seat can ask the codebase the same question and get the same answer. Source is not published.
+
+### Milestone (2026-12-16) — Noworodek (NWRD v2): our own GPU inference engine, on par with or ahead of llama.cpp on a 2015 Tesla M60
 
 - **Noworodek (NWRD v2)** — LLM inference engine written from scratch in Rust + CUDA (runtime NVRTC), **zero external Rust crates** (`[dependencies]` is empty). White-box weights: every tensor lives outside the binary in our `.nwrd` format and can be inspected or edited.
 - Same model (`Qwen3-4B-Instruct-2507`, 4-bit K-quant), same single GM204 die of a **Tesla M60 (Maxwell, 2015, 8 GB)**, same `wikitext-2` text:
