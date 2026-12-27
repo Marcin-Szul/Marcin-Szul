@@ -1,13 +1,13 @@
-# Marcin Szul — Founder @ AIONS
+# Marcin Szul — Agentic R&D Operator @ AIONS
 
-**[Live Landing & Beta](https://aions.lore-arc.org)** · **[AIONS Film — Welcome to the Future (4.5 min, YouTube)](https://youtu.be/-Sn9ft-X64U)** · **[3-Min Live Engineering Session (YouTube)](https://youtu.be/OVHGnFwuwBE)** · **[Interactive Cockpit Demo](https://aions.lore-arc.org/demo)** · **[Pure-Rust AI Office & Reliability Suite (`v0.5.0`)](https://github.com/Marcin-Szul/aions-terminator-office)**
+**[Live Landing & Beta](https://aions.lore-arc.org)** · **[AIONS Film — Welcome to the Future (4.5 min, YouTube)](https://youtu.be/-Sn9ft-X64U)** · **[3-Min Live Engineering Session (YouTube)](https://youtu.be/OVHGnFwuwBE)** · **[Interactive Cockpit Demo](https://aions.lore-arc.org/demo)** · **[Spitfire (`v0.3.1`) & Agent Reliability Core](https://github.com/Marcin-Szul/aions-terminator-office)**
 
 ![AIONS Cockpit Showcase](assets/aions-showcase.png)
 
 Building **100% Pure-Rust / C / TypeScript** AI systems on a bare-metal Proxmox GPU lab (`Dual-Xeon + Tesla P40 24 GiB + 2x Tesla M60 8 GiB`):
 
 - **[Live Engineering Video — 25 HTTP Wiretap Replays & Multi-Vendor Resilience (YouTube 1080p)](https://youtu.be/OVHGnFwuwBE):** Unedited `AIONS WEB` session showing fleet continuity when one cloud provider hits quota while `Claude`, local `MiMi 35B` (`Tesla P40`), and `Bielik 11B v3.2` (`8 GB Tesla M60`) run 25 controlled `llama.cpp` replays (`0/5 -> 3/5`) that led to **`crates/aions-revolver`** ([GIF & code](https://github.com/Marcin-Szul/aions-terminator-office)).
-- **[`aions-terminator-office`](https://github.com/Marcin-Szul/aions-terminator-office) (`v0.5.0`, MIT / Apache-2.0):** Includes **`aions-revolver`** + **`aions-spitfire v0.3.0`** + **`aions-firestarter v0.1.0`** (`64 µs` CBMS->DAG->IR logic compiler) (`< 1 ms` RAM Matrix Pre-Loader, 12 starter templates, `RUST_ANVIL` `bwrap --unshare-net` forge passing `22/22` Aider Polyglot Rust tests in `610 ms` on Xeon CPU with `0 MiB` VRAM), Zero-Python deterministic tool & reliability suite — `typst` PDFs in ~50 ms, native `.xlsx` formulas, `i128` financial math, **`aions-engram`** (`19–52 µs` zero-VRAM DDR4 fact socket, `122` facts), **`oi-kit-embedded`** (`45/45` tests), **`agent-reliability-core`**, and **`Bielik-11B-v3.2` Neural Socket + `LFM3-Omni` Full-Duplex Voice**.
+- **[`aions-terminator-office`](https://github.com/Marcin-Szul/aions-terminator-office) (`v0.3.1`, MIT / Apache-2.0):** Open-core **Spitfire** deterministic contract verification & **`agent-reliability-core`** — FSM/data-contract validation, 12 starter matrices, **`RUST_ANVIL`** `bwrap --unshare-net` sandbox synthesis, and `72/72` deterministic tests verified on GitHub Actions Ubuntu CI.
 - **[AIONS Web & Companion](https://aions.lore-arc.org) (`$0` Free):** Fixed-seat browser cockpit uniting `Claude Code`, `Codex`, `Antigravity`, local `llama.cpp` models, 2-way Telegram voice dispatch, and human teammates in one tab.
 - **Upstream `#![no_std]` Rust Kernel Contributions ([`nvdriver/nvdriver`](https://github.com/nvdriver/nvdriver)):**
   - [`nvdriver/nvdriver#969`](https://github.com/nvdriver/nvdriver/pull/969) — **MERGED** (`rmapi: fix Tesla M60 short name and Tesla P40 PCIe CE caps parity`, verified on physical `Tesla P40` CUDA silicon)
